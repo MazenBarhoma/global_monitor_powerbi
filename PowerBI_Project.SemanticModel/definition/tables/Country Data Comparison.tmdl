@@ -1,0 +1,578 @@
+table 'Country Data Comparison'
+	lineageTag: 9736ead2-6f53-4b0b-a7e6-442638fa05cd
+
+	column Country
+		dataType: string
+		lineageTag: 961535d4-079b-4dd9-919f-bea7d92c8ba8
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column Area
+		dataType: int64
+		formatString: 0
+		lineageTag: 2cc04167-9719-406e-a946-7fd41a07972e
+		summarizeBy: sum
+		sourceColumn: Area
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Birth Rate'
+		dataType: double
+		lineageTag: 1924bedf-bdb9-4eb3-bdf3-ccc249b7f9ee
+		summarizeBy: sum
+		sourceColumn: Birth Rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Current account balance'
+		dataType: int64
+		formatString: 0
+		lineageTag: 413b5ff0-0c7e-42b7-b834-65a7605dab42
+		summarizeBy: sum
+		sourceColumn: Current account balance
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Death Rate'
+		dataType: double
+		lineageTag: e31d160a-cc1b-4fa9-bd74-618d1944d56b
+		summarizeBy: sum
+		sourceColumn: Death Rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'External Debt'
+		dataType: int64
+		formatString: 0
+		lineageTag: 6c88cc6b-aeea-4895-8bb4-a54fa1f5aa91
+		summarizeBy: sum
+		sourceColumn: External Debt
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Electricity - consumption(kWh)'
+		dataType: int64
+		formatString: 0
+		lineageTag: d9da3e31-9ca8-4c71-853b-9cfd426151fc
+		summarizeBy: sum
+		sourceColumn: Electricity - consumption(kWh)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Electricity - production(kWh)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 6e04e7a2-a2ea-4066-bc1e-287e74a06695
+		summarizeBy: sum
+		sourceColumn: Electricity - production(kWh)
+
+		annotation SummarizationSetBy = Automatic
+
+	column Exports
+		dataType: int64
+		formatString: 0
+		lineageTag: db453b8b-2d79-4df6-8b17-578ce810c69c
+		summarizeBy: sum
+		sourceColumn: Exports
+
+		annotation SummarizationSetBy = Automatic
+
+	column GDP
+		dataType: int64
+		formatString: 0
+		lineageTag: 8899d0e1-87c1-4e7d-9292-4cc68edb3f47
+		summarizeBy: sum
+		sourceColumn: GDP
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'GDP per Capita'
+		dataType: int64
+		formatString: 0
+		lineageTag: bd067ac4-19d7-4c64-abe3-03086a7bf49b
+		summarizeBy: sum
+		sourceColumn: GDP per Capita
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'GDP Growth Rate'
+		dataType: double
+		lineageTag: 9b121128-94e6-4683-b859-28956ecf8fb2
+		summarizeBy: sum
+		sourceColumn: GDP Growth Rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'HIV Rate'
+		dataType: double
+		lineageTag: b44ab09d-a37f-445a-a2cd-e2bda661024b
+		summarizeBy: sum
+		sourceColumn: HIV Rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'HIV/AIDS - deaths'
+		dataType: int64
+		formatString: 0
+		lineageTag: 04c70582-9f03-4572-ae14-af4a0ba64610
+		summarizeBy: sum
+		sourceColumn: HIV/AIDS - deaths
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'HIV/AIDS - people living with HIV/AIDS'
+		dataType: int64
+		formatString: 0
+		lineageTag: 29ccb26b-a235-4449-b7c8-818113b7eb71
+		summarizeBy: sum
+		sourceColumn: HIV/AIDS - people living with HIV/AIDS
+
+		annotation SummarizationSetBy = Automatic
+
+	column Highways(km)
+		dataType: int64
+		formatString: 0
+		lineageTag: e69f4ecd-651a-427c-80b6-a966f2b47825
+		summarizeBy: sum
+		sourceColumn: Highways(km)
+
+		annotation SummarizationSetBy = Automatic
+
+	column Imports
+		dataType: int64
+		formatString: 0
+		lineageTag: e1bb6ee6-8667-49ee-9e4d-6dd43ab24c82
+		summarizeBy: sum
+		sourceColumn: Imports
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Industrial production growth rate(%)'
+		dataType: double
+		lineageTag: c096d961-793c-4309-a9ea-b31eccefacf3
+		summarizeBy: sum
+		sourceColumn: Industrial production growth rate(%)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Infant Mortality'
+		dataType: double
+		lineageTag: a2f5bbc5-6395-4d47-bf3b-4378f84f46f1
+		summarizeBy: sum
+		sourceColumn: Infant Mortality
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Inflation Rate'
+		dataType: double
+		lineageTag: 82567fce-25a1-4ee4-8894-61c5fc782ca3
+		summarizeBy: sum
+		sourceColumn: Inflation Rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Internet hosts'
+		dataType: int64
+		formatString: 0
+		lineageTag: 2da3276e-5e83-4be2-bc62-6b38312d7d4b
+		summarizeBy: sum
+		sourceColumn: Internet hosts
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Internet Users'
+		dataType: int64
+		formatString: 0
+		lineageTag: d792959e-4d68-4210-9c1c-07e8490fbfe8
+		summarizeBy: sum
+		sourceColumn: Internet Users
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Investment (gross fixed)(% of GDP)'
+		dataType: double
+		lineageTag: f85dc569-ff5f-483e-926c-17a233119f49
+		summarizeBy: sum
+		sourceColumn: Investment (gross fixed)(% of GDP)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Labor Force'
+		dataType: int64
+		formatString: 0
+		lineageTag: 4bb0902d-fdc6-470c-8ac3-0955a7f54a9e
+		summarizeBy: sum
+		sourceColumn: Labor Force
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Life Expectancy'
+		dataType: double
+		lineageTag: 6ae440ac-e4f1-4d49-944c-974c035bf460
+		summarizeBy: sum
+		sourceColumn: Life Expectancy
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Military expenditures - dollar figure'
+		dataType: int64
+		formatString: 0
+		lineageTag: 54e7b814-b41d-4b1e-95e3-5346908c0c24
+		summarizeBy: sum
+		sourceColumn: Military expenditures - dollar figure
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Military expenditures - percent of GDP(%)'
+		dataType: double
+		lineageTag: 2f50434c-5da1-470f-9045-23233018ce13
+		summarizeBy: sum
+		sourceColumn: Military expenditures - percent of GDP(%)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Natural gas - consumption(cu m)'
+		dataType: int64
+		formatString: 0
+		lineageTag: fafc6bc9-cdce-460a-92ce-b82ac2bbf816
+		summarizeBy: sum
+		sourceColumn: Natural gas - consumption(cu m)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Natural gas - exports(cu m)'
+		dataType: int64
+		formatString: 0
+		lineageTag: dcc8b85c-4890-4892-bffa-453068a8baf5
+		summarizeBy: sum
+		sourceColumn: Natural gas - exports(cu m)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Natural gas - imports(cu m)'
+		dataType: int64
+		formatString: 0
+		lineageTag: c2a5fd29-c7d7-4334-8b7e-22b6ec840bf9
+		summarizeBy: sum
+		sourceColumn: Natural gas - imports(cu m)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Natural gas - production(cu m)'
+		dataType: int64
+		formatString: 0
+		lineageTag: a1627761-85ae-4d9a-a473-55cfc08b1930
+		summarizeBy: sum
+		sourceColumn: Natural gas - production(cu m)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Natural gas - proved reserves(cu m)'
+		dataType: int64
+		formatString: 0
+		lineageTag: b3f5a267-bbc7-491b-b694-1a3f9e5212fe
+		summarizeBy: sum
+		sourceColumn: Natural gas - proved reserves(cu m)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Oil - consumption(bbl/day)'
+		dataType: int64
+		formatString: 0
+		lineageTag: fa6ac76d-866f-4ab4-aecc-96abb5eff6f1
+		summarizeBy: sum
+		sourceColumn: Oil - consumption(bbl/day)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Oil - exports(bbl/day)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5f93d4fd-8da9-43d7-b64f-85b4017e1f52
+		summarizeBy: sum
+		sourceColumn: Oil - exports(bbl/day)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Oil - imports(bbl/day)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5051077d-d650-4617-b6a7-3fc0fde0c547
+		summarizeBy: sum
+		sourceColumn: Oil - imports(bbl/day)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Oil - production(bbl/day)'
+		dataType: int64
+		formatString: 0
+		lineageTag: ad8d8148-b87a-4381-ab2a-f1624657a803
+		summarizeBy: sum
+		sourceColumn: Oil - production(bbl/day)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Oil - proved reserves(bbl)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 3f75366a-bdc9-41c8-bf41-a43c2190abab
+		summarizeBy: sum
+		sourceColumn: Oil - proved reserves(bbl)
+
+		annotation SummarizationSetBy = Automatic
+
+	column Population
+		dataType: int64
+		formatString: 0
+		lineageTag: 4ecfc982-0d7d-4d39-9ba3-d2cf277d2445
+		summarizeBy: sum
+		sourceColumn: Population
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Public Debt'
+		dataType: double
+		lineageTag: d8b2cf06-fd92-4d0d-8003-802a21826c16
+		summarizeBy: sum
+		sourceColumn: Public Debt
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Railways(km)
+		dataType: int64
+		formatString: 0
+		lineageTag: 56b33a27-518f-4dbb-a21b-76d289d74d8b
+		summarizeBy: sum
+		sourceColumn: Railways(km)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Reserves of foreign exchange & gold'
+		dataType: int64
+		formatString: 0
+		lineageTag: 6e3f9e49-61c0-4d8e-8ad9-80265d24f1c0
+		summarizeBy: sum
+		sourceColumn: Reserves of foreign exchange & gold
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Telephones - main lines in use'
+		dataType: int64
+		formatString: 0
+		lineageTag: 45fe93ca-099c-42ba-851c-fc6a28fe4190
+		summarizeBy: sum
+		sourceColumn: Telephones - main lines in use
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mobile Phones'
+		dataType: int64
+		formatString: 0
+		lineageTag: 1f5161ef-14c2-4001-b9c1-89dfd994863d
+		summarizeBy: sum
+		sourceColumn: Mobile Phones
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fertility Rate'
+		dataType: double
+		lineageTag: 4f426ffd-e6e6-4ea2-8b06-86c06dd5764f
+		summarizeBy: sum
+		sourceColumn: Fertility Rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Unemployment
+		dataType: double
+		lineageTag: d5c6a396-dfb8-4bc3-83c1-9511bd5b7498
+		summarizeBy: sum
+		sourceColumn: Unemployment
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Data Completeness %'
+		dataType: double
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 9f36d015-c59c-4ebd-b9b3-032f95790a70
+		summarizeBy: sum
+		sourceColumn: Data Completeness %
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: 53b55fc3-29fd-4e59-a88b-59c689b06769
+		summarizeBy: none
+		sourceColumn: Region
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Continent
+		dataType: string
+		lineageTag: 1d007667-e41b-43d5-96f3-ad130bae2a02
+		summarizeBy: none
+		sourceColumn: Continent
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Map Name'
+		dataType: string
+		lineageTag: 58618c0a-d624-4dc0-b1f5-cba2c611c81c
+		dataCategory: Country
+		summarizeBy: none
+		sourceColumn: Map Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Grouping Income' =
+			
+			VAR g = 'Country Data Comparison'[GDP per Capita]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( g ), "No Data",
+			        g < 2000,  "Lowest",
+			        g < 6000,  "Lower Middle",
+			        g < 16000, "Higher Middle",
+			        "Highest"
+			    )
+		lineageTag: 6e00e1b0-ce2b-428c-a402-43236228cbe3
+		summarizeBy: none
+		sortByColumn: 'Grouping Income Sort'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Grouping Income Sort' =
+			
+			VAR g = 'Country Data Comparison'[GDP per Capita]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( g ), 5,
+			        g < 2000,  4,
+			        g < 6000,  3,
+			        g < 16000, 2,
+			        1
+			    )
+		isHidden
+		formatString: 0
+		lineageTag: ef15fd21-a668-4183-98ab-8b6dcc7f2606
+		summarizeBy: sum
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Health Risk Level' =
+			
+			VAR im = 'Country Data Comparison'[Infant Mortality]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( im ), "No Data",
+			        im < 10, "Low",
+			        im < 40, "Medium",
+			        "High"
+			    )
+		lineageTag: c43da53e-9f89-4ec4-867f-bafdb22059a8
+		summarizeBy: none
+		sortByColumn: 'Health Risk Sort'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Health Risk Sort' =
+			
+			VAR im = 'Country Data Comparison'[Infant Mortality]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( im ), 4,
+			        im < 10, 1,
+			        im < 40, 2,
+			        3
+			    )
+		isHidden
+		formatString: 0
+		lineageTag: b39f0939-dad2-45a6-b068-94ae24b70be2
+		summarizeBy: sum
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Country Data Comparison' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\mezona\Data analysis\DEPI Data Analysis\Technical\PowerBI Project\Country Data Comparison.csv"),[Delimiter=";", Columns=45, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Country", type text}, {"Area(sq km)", Int64.Type}, {"Birth rate(births/1000 population)", type number}, {"Current account balance", Int64.Type}, {"Death rate(deaths/1000 population)", type number}, {"Debt - external", Int64.Type}, {"Electricity - consumption(kWh)", Int64.Type}, {"Electricity - production(kWh)", Int64.Type}, {"Exports", Int64.Type}, {"GDP", Int64.Type}, {"GDP - per capita", Int64.Type}, {"GDP - real growth rate(%)", type number}, {"HIV/AIDS - adult prevalence rate(%)", type number}, {"HIV/AIDS - deaths", Int64.Type}, {"HIV/AIDS - people living with HIV/AIDS", Int64.Type}, {"Highways(km)", Int64.Type}, {"Imports", Int64.Type}, {"Industrial production growth rate(%)", type number}, {"Infant mortality rate(deaths/1000 live births)", type number}, {"Inflation rate (consumer prices)(%)", type number}, {"Internet hosts", Int64.Type}, {"Internet users", Int64.Type}, {"Investment (gross fixed)(% of GDP)", type number}, {"Labor force", Int64.Type}, {"Life expectancy at birth(years)", type number}, {"Military expenditures - dollar figure", Int64.Type}, {"Military expenditures - percent of GDP(%)", type number}, {"Natural gas - consumption(cu m)", Int64.Type}, {"Natural gas - exports(cu m)", Int64.Type}, {"Natural gas - imports(cu m)", Int64.Type}, {"Natural gas - production(cu m)", Int64.Type}, {"Natural gas - proved reserves(cu m)", Int64.Type}, {"Oil - consumption(bbl/day)", Int64.Type}, {"Oil - exports(bbl/day)", Int64.Type}, {"Oil - imports(bbl/day)", Int64.Type}, {"Oil - production(bbl/day)", Int64.Type}, {"Oil - proved reserves(bbl)", Int64.Type}, {"Population", Int64.Type}, {"Public debt(% of GDP)", type number}, {"Railways(km)", Int64.Type}, {"Reserves of foreign exchange & gold", Int64.Type}, {"Telephones - main lines in use", Int64.Type}, {"Telephones - mobile cellular", Int64.Type}, {"Total fertility rate(children born/woman)", type number}, {"Unemployment rate(%)", type number}}),
+				    #"Trimmed Text" = Table.TransformColumns(#"Changed Type",{{"Country", Text.Trim, type text}}),
+				    #"Replaced Value" = Table.ReplaceValue(#"Trimmed Text","#","",Replacer.ReplaceText,{"Country"}),
+				    #"Filtered Rows" = Table.SelectRows(#"Replaced Value", each [Population] <> null and [Population] <> ""),
+				    #"Filtered Rows1" = Table.SelectRows(#"Filtered Rows", each [GDP] <> null and [GDP] <> ""),
+				    #"Renamed Column" = Table.RenameColumns(#"Filtered Rows1", {
+				    {"Birth rate(births/1000 population)", "Birth Rate"},
+				    {"Death rate(deaths/1000 population)", "Death Rate"},
+				    {"GDP - per capita", "GDP per Capita"},
+				    {"GDP - real growth rate(%)", "GDP Growth Rate"},
+				    {"Infant mortality rate(deaths/1000 live births)", "Infant Mortality"},
+				    {"Inflation rate (consumer prices)(%)", "Inflation Rate"},
+				    {"Internet users", "Internet Users"},
+				    {"Life expectancy at birth(years)", "Life Expectancy"},
+				    {"Unemployment rate(%)", "Unemployment"},
+				    {"Area(sq km)", "Area"},
+				    {"Debt - external", "External Debt"},
+				    {"HIV/AIDS - adult prevalence rate(%)", "HIV Rate"},
+				    {"Labor force", "Labor Force"},
+				    {"Total fertility rate(children born/woman)", "Fertility Rate"},
+				    {"Telephones - mobile cellular", "Mobile Phones"},
+				    {"Public debt(% of GDP)", "Public Debt"}
+				}, MissingField.Ignore),
+				    #"Added Custom" = Table.AddColumn(#"Renamed Column", "Data Completeness %", each List.NonNullCount(Record.FieldValues(Record.RemoveFields(_, "Country"))) / (Record.FieldCount(_) - 1)),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Added Custom",{{"Data Completeness %", Percentage.Type}}),
+				    #"Sorted Rows" = Table.Sort(#"Changed Type1",{{"Data Completeness %", Order.Descending}}),
+				    #"Merged Queries" = Table.NestedJoin(#"Sorted Rows", {"Country"}, RegionMap, {"Country"}, "RegionMap", JoinKind.LeftOuter),
+				    #"Expanded RegionMap" = Table.ExpandTableColumn(#"Merged Queries", "RegionMap", {"Region", "Continent", "Map Name"}, {"Region", "Continent", "Map Name"}),
+				    #"Filtered Rows2" = Table.SelectRows(#"Expanded RegionMap", each ([Country] <> "European Union"))
+				in
+				    #"Filtered Rows2"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

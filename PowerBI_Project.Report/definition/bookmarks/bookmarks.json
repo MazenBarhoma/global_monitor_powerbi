@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmarksMetadata/1.0.0/schema.json",
+  "items": [
+    {
+      "name": "301c303a1bbb3cd462d0"
+    },
+    {
+      "displayName": "Health Views",
+      "name": "60e79786484d034b6037",
+      "children": [
+        "508412ea29d66ac6e456",
+        "ee0a9e0ebf2e69e828c3"
+      ]
+    }
+  ]
+}

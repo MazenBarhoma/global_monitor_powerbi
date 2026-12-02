@@ -1,0 +1,4 @@
+relationship AutoDetected_97b3c1e4-c73a-48ed-a03f-068bd4ad494c
+	fromColumn: 'Country Data Comparison'.Region
+	toColumn: DimRegion.Region
+

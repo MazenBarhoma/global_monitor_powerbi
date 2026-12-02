@@ -1,0 +1,145 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "87447e211dd83fbe88db",
+  "position": {
+    "x": 795.71428571428578,
+    "y": 492.85714285714289,
+    "z": 10000,
+    "height": 217.14285714285717,
+    "width": 468.57142857142861,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "multiRowCard",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Avg Inflation Rate"
+                }
+              },
+              "queryRef": "_Measures.Avg Inflation Rate",
+              "nativeQueryRef": "Avg Inflation Rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Avg Unemployment"
+                }
+              },
+              "queryRef": "_Measures.Avg Unemployment",
+              "nativeQueryRef": "Avg Unemployment"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Avg Infant Mortality"
+                }
+              },
+              "queryRef": "_Measures.Avg Infant Mortality",
+              "nativeQueryRef": "Avg Infant Mortality"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Avg Birth Rate"
+                }
+              },
+              "queryRef": "_Measures.Avg Birth Rate",
+              "nativeQueryRef": "Avg Birth Rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Avg HIV Rate"
+                }
+              },
+              "queryRef": "_Measures.Avg HIV Rate",
+              "nativeQueryRef": "Avg HIV Rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Internet Spreading %"
+                }
+              },
+              "queryRef": "_Measures.Internet Spreading %",
+              "nativeQueryRef": "Internet Spreading %"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Country Data Comparison"
+                        }
+                      },
+                      "Property": "Data Completeness %"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Sum(Country Data Comparison.Data Completeness %)",
+              "nativeQueryRef": "Average of Data Completeness %"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Avg Inflation Rate"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

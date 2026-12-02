@@ -1,0 +1,162 @@
+table _Measures
+	lineageTag: 5a7589a3-4244-4649-b974-246a3c46ad0a
+
+	measure 'Total Countries' = COUNTROWS ( 'Country Data Comparison' )
+		formatString: #,0
+		lineageTag: 1acd86b6-ed86-4942-a998-f3eb27ad0993
+
+	measure 'Total Population' = SUM ( 'Country Data Comparison'[Population] )
+		formatString: #,0
+		lineageTag: 2fff21d0-0a9e-4e05-a27a-1b9d8ff6e6b9
+
+	measure 'Total GDP' = SUM ( 'Country Data Comparison'[GDP] )
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: e4f08e32-5b56-426e-bcd2-b7a5a5a67551
+
+	measure 'Weighted GDP per Capita' =
+			
+			DIVIDE ( [Total GDP], [Total Population] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 97d8b94c-852d-4b73-a72b-43e9cca4ce63
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'Weighted Life Expectancy' =
+			
+			VAR ValidCountries =
+			    FILTER (
+			        'Country Data Comparison',
+			        NOT ISBLANK ( 'Country Data Comparison'[Life Expectancy] )
+			    )
+			RETURN
+			    DIVIDE (
+			        SUMX ( ValidCountries, 'Country Data Comparison'[Life Expectancy] * 'Country Data Comparison'[Population] ),
+			        SUMX ( ValidCountries, 'Country Data Comparison'[Population] )
+			    )
+		formatString: 0.0 "Yrs"
+		lineageTag: 02184f56-5daa-4388-be89-ca33d480cdc1
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Internet Spreading %' =
+			
+			VAR PopWithData =
+			    CALCULATE (
+			        [Total Population],
+			        NOT ISBLANK ( 'Country Data Comparison'[Internet Users] )
+			    )
+			RETURN
+			    DIVIDE ( SUM ( 'Country Data Comparison'[Internet Users] ), PopWithData )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 6a40f86e-5b6e-4cbb-b537-c412b05d3051
+
+	measure 'Trade Balance' =
+			
+			SUM ( 'Country Data Comparison'[Exports] ) - SUM ( 'Country Data Comparison'[Imports] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 7b3a54c5-5086-46c7-a39a-b10729e64f0b
+
+	measure 'Avg Infant Mortality' =
+			
+			AVERAGE ( 'Country Data Comparison'[Infant Mortality] )
+		formatString: 0.0
+		lineageTag: a0135bb6-6443-4f67-b0e0-ff4cac18923b
+
+	measure 'GDP % of World' =
+			
+			VAR WorldGDP =
+			    CALCULATE ( [Total GDP], REMOVEFILTERS () )
+			RETURN
+			    DIVIDE ( [Total GDP], WorldGDP )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 152933d0-7b95-4977-baac-e8b433610b8c
+
+	measure 'GDP Rank' =
+			
+			SWITCH (
+			    TRUE (),
+			    ISINSCOPE ( 'Country Data Comparison'[Country] ),
+			        RANKX (
+			            ALLSELECTED ( 'Country Data Comparison'[Country] ),
+			            [Total GDP],
+			            ,
+			            DESC,
+			            DENSE
+			        ),
+			    ISINSCOPE ( DimRegion[Region] ),
+			        RANKX (
+			            ALLSELECTED ( DimRegion ),
+			            [Total GDP],
+			            ,
+			            DESC,
+			            DENSE
+			        )
+			)
+		formatString: 0
+		lineageTag: 584b2953-64f9-42b9-ae38-035ec01b72be
+
+	measure 'Life Exp vs Global Avg' =
+			
+			VAR GlobalLE =
+			    CALCULATE ( [Weighted Life Expectancy], REMOVEFILTERS () )
+			RETURN
+			    [Weighted Life Expectancy] - GlobalLE
+		formatString: +0.0;-0.0;0.0
+		lineageTag: 4e2e624f-21a8-4b1c-88c3-af54c008f7ce
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Trade Status Color' =
+			
+			VAR tb = [Trade Balance]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( tb ), "#9E9E9E",
+			        tb > 0, "#2E7D32",
+			        "#C62828"
+			    )
+		lineageTag: be3ed082-5c55-489f-b64c-6c3b6111f8fb
+
+	measure 'Avg Inflation Rate' =
+			
+			DIVIDE ( AVERAGE ( 'Country Data Comparison'[Inflation Rate] ), 100 )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 25aab6f1-690f-48ca-9951-8d9fad8ca68f
+
+	measure 'Avg Unemployment' =
+			
+			DIVIDE ( AVERAGE ( 'Country Data Comparison'[Unemployment] ), 100 )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: ab07f303-4f64-4eb6-bfdf-796864aa3d8c
+
+	measure 'Active Filter Subtitle' =
+			
+			SELECTEDVALUE ( DimRegion[Region], "All Regions" ) & "  |  " &
+			SELECTEDVALUE ( 'Country Data Comparison'[Grouping Income], "All Income Groups" )
+		lineageTag: 95907044-96b5-4a09-bed2-dc9ebd059a3d
+
+	measure 'Avg Birth Rate' =
+			
+			AVERAGE ( 'Country Data Comparison'[Birth Rate] )
+		formatString: 0.0
+		lineageTag: 5d9fe578-6db7-4a13-84ab-f3ce0a5ab92a
+
+	measure 'Avg HIV Rate' =
+			
+			DIVIDE ( AVERAGE ( 'Country Data Comparison'[HIV Rate] ), 100 )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 820c5546-8d26-4fc2-bea3-718b4c79662d
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

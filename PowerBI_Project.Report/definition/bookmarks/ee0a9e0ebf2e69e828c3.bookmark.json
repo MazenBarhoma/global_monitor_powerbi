@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.2.0/schema.json",
+  "displayName": "HIV Outliers",
+  "name": "ee0a9e0ebf2e69e828c3",
+  "options": {
+    "targetVisualNames": [
+      "7f0543f8214d8cb166b1",
+      "45790bd163378cb2b153"
+    ],
+    "suppressActiveSection": true,
+    "suppressData": true
+  },
+  "explorationState": {
+    "version": "1.0",
+    "activeSection": "eed7406f84538ff4c919",
+    "sections": {
+      "eed7406f84538ff4c919": {
+        "visualContainers": {
+          "7f0543f8214d8cb166b1": {
+            "singleVisual": {
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "45790bd163378cb2b153": {
+            "singleVisual": {}
+          }
+        }
+      }
+    }
+  }
+}

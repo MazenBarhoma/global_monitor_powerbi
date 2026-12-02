@@ -1,0 +1,48 @@
+table DimRegion
+	lineageTag: 1a6c9b36-2b77-49a1-bb9e-d80947993a98
+
+	column Region
+		dataType: string
+		lineageTag: 39608330-e299-4e05-b507-1f8e80041956
+		summarizeBy: none
+		sourceColumn: Region
+		sortByColumn: 'Region Sort'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Countries Count'
+		dataType: int64
+		formatString: 0
+		lineageTag: 77e2521a-d00d-42d3-98df-c031b26bc8e2
+		summarizeBy: none
+		sourceColumn: Countries Count
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Sort'
+		dataType: int64
+		formatString: 0
+		lineageTag: f45ed12c-5046-4c0b-b013-e0a3925e17d9
+		summarizeBy: none
+		sourceColumn: Region Sort
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimRegion = m
+		mode: import
+		source =
+				let
+				    Source = RegionMap,
+				    #"Grouped Rows" = Table.Group(Source, {"Region"}, {{"Countries Count", each Table.RowCount(_), Int64.Type}}),
+				    #"Sorted Rows" = Table.Sort(#"Grouped Rows",{{"Countries Count", Order.Descending}}),
+				    #"Added Index" = Table.AddIndexColumn(#"Sorted Rows", "Index", 1, 1, Int64.Type),
+				    #"Renamed Columns" = Table.RenameColumns(#"Added Index",{{"Index", "Region Sort"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
